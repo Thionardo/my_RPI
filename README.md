@@ -1,5 +1,5 @@
 # my-rpi
 
-As of Mon Nov 30 01:10:05 PM PST 2026, my Raspberry-Pi has the following IP:
+As of Tue Dec  1 04:33:27 PM PST 2026, my Raspberry-Pi has the following IP:
 
-- wlan0 : 10.133.0.180 [SSH](ssh://Thionardo@10.133.0.180) [SFTP](sftp://Thionardo@10.133.0.180) - Signal strength: 90%
+- wlan0 : 10.133.0.137 [SSH](ssh://Thionardo@10.133.0.137) [SFTP](sftp://Thionardo@10.133.0.137) - Signal strength: 75%
